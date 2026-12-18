@@ -2,5 +2,5 @@
   "name": "personal-setup",
   "displayName": "Personal Setup",
   "version": "1.0.0",
-  "description": "Personal working agreements, research and validation rules, proactive Archify explainer opt-in, and opt-in Hydrogen subagent execution handoffs."
+  "description": "Personal working agreements, research and validation rules, proactive Archify explainer opt-in, and opt-in Gemini subagent execution handoffs (Helium, Hydrogen, Neon, Carbon)."
 }
