@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "hindsight": {
+      "url": "http://192.168.2.251:18888/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${HINDSIGHT_API_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "HINDSIGHT_API_TOKEN",
+          "title": "Hindsight API Token",
+          "description": "Bearer token from Bitwarden folder Hermes (item: Hindsight RPi5 default - API, field: Password)."
+        }
+      ]
+    }
+  }
+}

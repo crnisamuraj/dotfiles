@@ -1,0 +1,6 @@
+{
+  "name": "hindsight",
+  "displayName": "Hindsight Memory",
+  "version": "1.0.0",
+  "description": "Multi-bank Hindsight MCP server connection with user-prompted Bearer authentication."
+}
