@@ -1,0 +1,20 @@
+{
+  "model.provider": "openai-codex",
+  "agent.reasoning_effort": "high",
+  "delegation.max_concurrent_children": 13,
+  "delegation.gateway_mode": "background",
+  "delegation.backends.model_map.options": [
+    {"name":"worker-luna", "provider":"openai-codex", "model":"gpt-6-luna", "reasoning_effort":"high", "description":"Quick deterministic work: extract, summarize, classify, format or inventory. Do not subdelegate."},
+    {"name":"Worker-kimi27-code", "provider":"local-localhost-8317", "model":"kimi-k2.7-code", "reasoning_effort":"high", "description":"Routine isolated edits, boilerplate and test scaffolding with explicit checks. Do not subdelegate."},
+    {"name":"Worker-kimit28-code", "provider":"local-localhost-8317", "model":"kimi-k2.8-code", "reasoning_effort":"high", "description":"Standard features, bug fixes, tests and bounded multi-file refactoring. Verify acceptance checks. Do not subdelegate."},
+    {"name":"Investigator-Kimi-k31pro", "provider":"local-localhost-8317", "model":"kimi-k3.1-pro", "reasoning_effort":"high", "description":"Research, logs, code exploration and independent evidence checks. Read-only by default; do not subdelegate."},
+    {"name":"worker-terra", "provider":"openai-codex", "model":"gpt-6.1-terra", "reasoning_effort":"high", "description":"Default executor for complex implementation, approved operations, integration and verification. Only request one focused read-only consultation for a genuine unresolved decision. Return blockers to the lead."},
+    {"name":"Investigator-sol", "provider":"openai-codex", "model":"gpt-6.1-sol", "reasoning_effort":"high", "description":"Independent root-cause analysis, architecture and final review. Prefer read-only evidence and competing explanations. No further delegation as consultant."},
+    {"name":"architect-astra", "provider":"openai-codex", "model":"gpt-6.3-astra", "reasoning_effort":"high", "description":"Strategic planning, conflicting evidence and difficult decisions. Read-only consultant unless assigned project lead. As lead, split only independent work within approval, verify results and synthesize. No recursive consultation."}
+  ],
+  "delegation.backends.model_map.default": "worker-terra",
+  "delegation.backend": "model_map",
+  "delegation.orchestrator_enabled": true,
+  "delegation.max_spawn_depth": 2,
+  "model.default": "gpt-6.1-sol"
+}
